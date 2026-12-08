@@ -69,7 +69,7 @@ Environment variables (`HOMEBASE_CAPTAIN_PUBLIC_KEY_FILE`,
 `HOMEBASE_BRIDGE_PUBLIC_KEY_FILE`, `HOMEBASE_ADMISSION_PRIVATE_KEY_FILE`,
 `HOMEBASE_VERIFIER_PUBLIC_KEY_FILE`, `HOMEBASE_VERIFIER_KEY_ID`,
 `HOMEBASE_RECEIPT_PRIVATE_KEY_FILE`) point at these files. Keys are provisioned
-once (see `dotfiles/bin/provision-authority-keys.sh`) and persisted; they are
+once (see [`bin/provision-authority-keys.sh`](https://github.com/jwalin-shah/dotfiles/blob/69fb07d0c3525805ec44aa17567ebb61ffcbbd2f/bin/provision-authority-keys.sh) in `jwalin-shah/dotfiles` at `69fb07d0c3525805ec44aa17567ebb61ffcbbd2f`; that path is not in this repository) and persisted; they are
 never generated per-launch.
 
 The optional epistemic route requires `HOMEBASE_EPISTEMIC_PROMOTER_ID`,
