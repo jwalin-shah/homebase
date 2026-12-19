@@ -1,4 +1,16 @@
-# HomeBase: Contract/Grant Admission and Durable Signed Receipt Authority
+# HomeBase
+
+An agent submits a request. The connection drops before the reply arrives. Should it send the same request again?
+
+The [Dafny model](verification/dafny/EffectReducer.dfy) distinguishes an unknown outcome from a known failure. That distinction matters whenever a second request could repeat an action.
+
+| What the model can establish | Next step |
+| --- | --- |
+| The original result can be reconciled | Look up the outcome first |
+| Verified duplicate protection and safe retry support allow another attempt | Retry under those guarantees |
+| Neither route is established | Require a person to resolve the outcome |
+
+For the implementation, follow a record through the [Go ledger](internal/ledger/store.go) and [durability test](internal/ledger/store_test.go). The formal model describes decision rules. The test exercises persistence separately.
 
 **Status:** Source binds to loopback; `PORT` defaults to 8080. The deployment's canonical caller URL must be read from its service configuration before Bridge activation.
 
