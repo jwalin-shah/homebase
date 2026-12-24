@@ -1,0 +1,5 @@
+# Private keys never belong in this repository. See docs/SECURITY-exposed-key.md.
+.keys/
+*.pem
+*.key
+*.priv
